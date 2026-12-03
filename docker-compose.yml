@@ -1,0 +1,98 @@
+name: big-data-hw3
+x-hdfs: &hdfs
+  platform: linux/amd64
+  image: apache/hadoop:3.4.1
+  user: "0:0"
+  entrypoint: ["/bin/bash", "-ec"]
+  environment:
+    HADOOP_CONF_DIR: /lab/conf
+    HADOOP_HEAPSIZE_MAX: "512"
+  volumes:
+    - ./hadoop/conf:/lab/conf:ro
+
+x-datanode: &datanode
+  <<: *hdfs
+  depends_on:
+    namenode:
+      condition: service_started
+  command: ["exec hdfs datanode"]
+
+services:
+  namenode:
+    <<: *hdfs
+    hostname: namenode
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - nn:/data/name
+    command:
+      - |
+        if [ ! -f /data/name/current/VERSION ]; then
+          hdfs namenode -format -nonInteractive
+        fi
+        exec hdfs namenode
+  dn1:
+    <<: *datanode
+    hostname: dn1
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - dn1:/data/blocks
+  dn2:
+    <<: *datanode
+    hostname: dn2
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - dn2:/data/blocks
+  dn3:
+    <<: *datanode
+    hostname: dn3
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - dn3:/data/blocks
+  job-build:
+    image: maven:3.9.9-eclipse-temurin-11
+    volumes:
+      - ./hadoop:/source:ro
+      - job:/job
+      - maven-cache:/root/.m2
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        build_dir=$$(mktemp -d)
+        trap 'rm -rf -- "$$build_dir"' EXIT
+        cd "$$build_dir"
+        cp -R /source/pom.xml /source/src .
+        mvn -B -ntp package
+        cp target/events-1.0.jar /job/events.jar.tmp
+        mv /job/events.jar.tmp /job/events.jar
+  hdfs-init:
+    <<: *hdfs
+    depends_on:
+      dn1: {condition: service_started}
+      dn2: {condition: service_started}
+      dn3: {condition: service_started}
+      job-build: {condition: service_completed_successfully}
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - ./hadoop/init.sh:/lab/init.sh:ro
+      - job:/job:ro
+      - dataset:/dataset
+    command: ["exec bash /lab/init.sh"]
+  runner:
+    <<: *hdfs
+    environment:
+      HADOOP_CONF_DIR: /lab/conf
+      HADOOP_HEAPSIZE_MAX: "768"
+    volumes:
+      - ./hadoop/conf:/lab/conf:ro
+      - job:/job:ro
+      - dataset:/dataset:ro
+    command: ["exec sleep infinity"]
+
+volumes:
+  nn:
+  dn1:
+  dn2:
+  dn3:
+  dataset:
+  job:
+  maven-cache:
