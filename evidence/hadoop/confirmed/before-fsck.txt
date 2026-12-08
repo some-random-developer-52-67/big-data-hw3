@@ -1,0 +1,51 @@
+FSCK started by root (auth:SIMPLE) from /172.24.0.2 for path /shop/input/events.csv at Mon Dec 07 22:26:21 UTC 2026
+
+/shop/input/events.csv 268435421 bytes, replicated: replication=3, 8 block(s):  OK
+0. BP-911582206-172.24.0.5-1796682254415:blk_1073741825_1001 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK]]
+1. BP-911582206-172.24.0.5-1796682254415:blk_1073741826_1002 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK]]
+2. BP-911582206-172.24.0.5-1796682254415:blk_1073741827_1003 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK], DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK]]
+3. BP-911582206-172.24.0.5-1796682254415:blk_1073741828_1004 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK], DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK]]
+4. BP-911582206-172.24.0.5-1796682254415:blk_1073741829_1005 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK]]
+5. BP-911582206-172.24.0.5-1796682254415:blk_1073741830_1006 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK]]
+6. BP-911582206-172.24.0.5-1796682254415:blk_1073741831_1007 len=33554432 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK], DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK]]
+7. BP-911582206-172.24.0.5-1796682254415:blk_1073741832_1008 len=33554397 Live_repl=3  [DatanodeInfoWithStorage[172.24.0.8:9866,DS-807f31fd-2a01-4b20-ac27-43f0b2f8cb0d,DISK], DatanodeInfoWithStorage[172.24.0.7:9866,DS-09ed004d-98a1-43be-bc89-e2357490d07c,DISK], DatanodeInfoWithStorage[172.24.0.9:9866,DS-219db87e-8d3c-4e5e-a5d2-8db30268b2a3,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	3
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	268435421 B
+ Total files:	1
+ Total blocks (validated):	8 (avg. block size 33554427 B)
+ Minimally replicated blocks:	8 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	3
+ Average block replication:	3.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Mon Dec 07 22:26:21 UTC 2026 in 4 milliseconds
+
+
+The filesystem under path '/shop/input/events.csv' is HEALTHY

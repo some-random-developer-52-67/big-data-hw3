@@ -1,0 +1,571 @@
+2026-12-07 22:27:28,547 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-jobtracker.properties,hadoop-metrics2.properties
+2026-12-07 22:27:28,683 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+2026-12-07 22:27:28,683 INFO MetricsSystemImpl: JobTracker metrics system started
+2026-12-07 22:27:28,828 WARN JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+2026-12-07 22:27:28,958 INFO FileInputFormat: Total input files to process : 1
+2026-12-07 22:27:29,023 INFO JobSubmitter: number of splits:8
+2026-12-07 22:27:29,139 INFO JobSubmitter: Submitting tokens for job: job_local901362762_0001
+2026-12-07 22:27:29,142 INFO JobSubmitter: Executing with tokens: []
+2026-12-07 22:27:29,271 INFO Job: The url to track the job: http://localhost:8080/
+2026-12-07 22:27:29,272 INFO Job: Running job: job_local901362762_0001
+2026-12-07 22:27:29,273 INFO LocalJobRunner: OutputCommitter set in config null
+2026-12-07 22:27:29,279 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:29,279 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:29,280 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:29,280 INFO LocalJobRunner: OutputCommitter is org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+2026-12-07 22:27:29,325 INFO LocalJobRunner: Waiting for map tasks
+2026-12-07 22:27:29,325 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000000_0
+2026-12-07 22:27:29,345 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:29,345 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:29,345 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:29,382 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:29,390 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:0+33554432
+2026-12-07 22:27:29,435 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:29,435 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:29,435 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:29,435 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:29,435 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:29,440 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:30,277 INFO Job: Job job_local901362762_0001 running in uber mode : false
+2026-12-07 22:27:30,280 INFO Job:  map 0% reduce 0%
+2026-12-07 22:27:30,781 INFO LocalJobRunner: 
+2026-12-07 22:27:30,781 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:30,781 INFO MapTask: Spilling map output
+2026-12-07 22:27:30,781 INFO MapTask: bufstart = 0; bufend = 17112335; bufvoid = 104857600
+2026-12-07 22:27:30,781 INFO MapTask: kvstart = 26214396(104857584); kvend = 23338456(93353824); length = 2875941/6553600
+2026-12-07 22:27:31,004 INFO MapTask: Finished spill 0
+2026-12-07 22:27:31,029 INFO Task: Task:attempt_local901362762_0001_m_000000_0 is done. And is in the process of committing
+2026-12-07 22:27:31,039 INFO LocalJobRunner: map
+2026-12-07 22:27:31,039 INFO Task: Task 'attempt_local901362762_0001_m_000000_0' done.
+2026-12-07 22:27:31,047 INFO Task: Final Counters for attempt_local901362762_0001_m_000000_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=10825
+		FILE: Number of bytes written=719999
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=33558528
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=5
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=718996
+		Map output records=718986
+		Map output bytes=17112335
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=718986
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=155
+		Total committed heap usage (bytes)=527433728
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=10
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:31,047 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000000_0
+2026-12-07 22:27:31,047 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000001_0
+2026-12-07 22:27:31,050 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:31,050 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:31,051 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:31,051 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:31,055 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:33554432+33554432
+2026-12-07 22:27:31,059 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:31,059 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:31,059 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:31,059 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:31,059 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:31,059 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:31,287 INFO Job:  map 100% reduce 0%
+2026-12-07 22:27:31,994 INFO LocalJobRunner: 
+2026-12-07 22:27:31,995 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:31,995 INFO MapTask: Spilling map output
+2026-12-07 22:27:31,995 INFO MapTask: bufstart = 0; bufend = 16838389; bufvoid = 104857600
+2026-12-07 22:27:31,995 INFO MapTask: kvstart = 26214396(104857584); kvend = 23384316(93537264); length = 2830081/6553600
+2026-12-07 22:27:32,121 INFO MapTask: Finished spill 0
+2026-12-07 22:27:32,133 INFO Task: Task:attempt_local901362762_0001_m_000001_0 is done. And is in the process of committing
+2026-12-07 22:27:32,143 INFO LocalJobRunner: map
+2026-12-07 22:27:32,143 INFO Task: Task 'attempt_local901362762_0001_m_000001_0' done.
+2026-12-07 22:27:32,144 INFO Task: Final Counters for attempt_local901362762_0001_m_000001_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=11704
+		FILE: Number of bytes written=720166
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=67117056
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=7
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=707532
+		Map output records=707521
+		Map output bytes=16838389
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=707521
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=95
+		Total committed heap usage (bytes)=578289664
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:32,144 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000001_0
+2026-12-07 22:27:32,144 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000002_0
+2026-12-07 22:27:32,148 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:32,148 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:32,148 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:32,149 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:32,151 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:67108864+33554432
+2026-12-07 22:27:32,154 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:32,154 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:32,154 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:32,154 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:32,154 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:32,155 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:32,945 INFO LocalJobRunner: 
+2026-12-07 22:27:32,946 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:32,946 INFO MapTask: Spilling map output
+2026-12-07 22:27:32,946 INFO MapTask: bufstart = 0; bufend = 16700157; bufvoid = 104857600
+2026-12-07 22:27:32,946 INFO MapTask: kvstart = 26214396(104857584); kvend = 23408184(93632736); length = 2806213/6553600
+2026-12-07 22:27:33,081 INFO MapTask: Finished spill 0
+2026-12-07 22:27:33,085 INFO Task: Task:attempt_local901362762_0001_m_000002_0 is done. And is in the process of committing
+2026-12-07 22:27:33,093 INFO LocalJobRunner: map
+2026-12-07 22:27:33,093 INFO Task: Task 'attempt_local901362762_0001_m_000002_0' done.
+2026-12-07 22:27:33,094 INFO Task: Final Counters for attempt_local901362762_0001_m_000002_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=12583
+		FILE: Number of bytes written=720333
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=100675584
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=9
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701565
+		Map output records=701554
+		Map output bytes=16700157
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701554
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=26
+		Total committed heap usage (bytes)=631767040
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:33,094 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000002_0
+2026-12-07 22:27:33,094 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000003_0
+2026-12-07 22:27:33,099 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:33,099 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:33,099 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:33,103 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:33,107 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:100663296+33554432
+2026-12-07 22:27:33,113 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:33,113 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:33,114 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:33,114 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:33,114 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:33,115 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:33,946 INFO LocalJobRunner: 
+2026-12-07 22:27:33,947 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:33,948 INFO MapTask: Spilling map output
+2026-12-07 22:27:33,948 INFO MapTask: bufstart = 0; bufend = 16699467; bufvoid = 104857600
+2026-12-07 22:27:33,948 INFO MapTask: kvstart = 26214396(104857584); kvend = 23407828(93631312); length = 2806569/6553600
+2026-12-07 22:27:34,069 INFO MapTask: Finished spill 0
+2026-12-07 22:27:34,072 INFO Task: Task:attempt_local901362762_0001_m_000003_0 is done. And is in the process of committing
+2026-12-07 22:27:34,077 INFO LocalJobRunner: map
+2026-12-07 22:27:34,078 INFO Task: Task 'attempt_local901362762_0001_m_000003_0' done.
+2026-12-07 22:27:34,078 INFO Task: Final Counters for attempt_local901362762_0001_m_000003_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=13462
+		FILE: Number of bytes written=720500
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=134234112
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701654
+		Map output records=701643
+		Map output bytes=16699467
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701643
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=33
+		Total committed heap usage (bytes)=673185792
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:34,078 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000003_0
+2026-12-07 22:27:34,078 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000004_0
+2026-12-07 22:27:34,079 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:34,079 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:34,079 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:34,080 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:34,081 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:134217728+33554432
+2026-12-07 22:27:34,083 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:34,083 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:34,083 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:34,084 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:34,084 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:34,084 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:34,882 INFO LocalJobRunner: 
+2026-12-07 22:27:34,883 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:34,883 INFO MapTask: Spilling map output
+2026-12-07 22:27:34,883 INFO MapTask: bufstart = 0; bufend = 16698089; bufvoid = 104857600
+2026-12-07 22:27:34,883 INFO MapTask: kvstart = 26214396(104857584); kvend = 23407796(93631184); length = 2806601/6553600
+2026-12-07 22:27:35,008 INFO MapTask: Finished spill 0
+2026-12-07 22:27:35,016 INFO Task: Task:attempt_local901362762_0001_m_000004_0 is done. And is in the process of committing
+2026-12-07 22:27:35,027 INFO LocalJobRunner: map
+2026-12-07 22:27:35,027 INFO Task: Task 'attempt_local901362762_0001_m_000004_0' done.
+2026-12-07 22:27:35,028 INFO Task: Final Counters for attempt_local901362762_0001_m_000004_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=14341
+		FILE: Number of bytes written=720667
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=167792640
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=13
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701661
+		Map output records=701651
+		Map output bytes=16698089
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701651
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=26
+		Total committed heap usage (bytes)=717225984
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=10
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:35,028 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000004_0
+2026-12-07 22:27:35,028 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000005_0
+2026-12-07 22:27:35,031 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:35,031 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:35,031 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:35,033 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:35,045 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:167772160+33554432
+2026-12-07 22:27:35,053 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:35,054 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:35,054 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:35,054 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:35,054 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:35,055 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:35,855 INFO LocalJobRunner: 
+2026-12-07 22:27:35,855 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:35,855 INFO MapTask: Spilling map output
+2026-12-07 22:27:35,855 INFO MapTask: bufstart = 0; bufend = 16699438; bufvoid = 104857600
+2026-12-07 22:27:35,855 INFO MapTask: kvstart = 26214396(104857584); kvend = 23407996(93631984); length = 2806401/6553600
+2026-12-07 22:27:35,969 INFO MapTask: Finished spill 0
+2026-12-07 22:27:35,975 INFO Task: Task:attempt_local901362762_0001_m_000005_0 is done. And is in the process of committing
+2026-12-07 22:27:35,986 INFO LocalJobRunner: map
+2026-12-07 22:27:35,987 INFO Task: Task 'attempt_local901362762_0001_m_000005_0' done.
+2026-12-07 22:27:35,987 INFO Task: Final Counters for attempt_local901362762_0001_m_000005_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=14708
+		FILE: Number of bytes written=720834
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=201351168
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=15
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701612
+		Map output records=701601
+		Map output bytes=16699438
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701601
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=28
+		Total committed heap usage (bytes)=736100352
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:35,988 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000005_0
+2026-12-07 22:27:35,988 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000006_0
+2026-12-07 22:27:35,993 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:35,994 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:35,994 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:35,998 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:36,003 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:201326592+33554432
+2026-12-07 22:27:36,006 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:36,007 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:36,007 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:36,007 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:36,007 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:36,007 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:36,800 INFO LocalJobRunner: 
+2026-12-07 22:27:36,801 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:36,801 INFO MapTask: Spilling map output
+2026-12-07 22:27:36,801 INFO MapTask: bufstart = 0; bufend = 16697638; bufvoid = 104857600
+2026-12-07 22:27:36,801 INFO MapTask: kvstart = 26214396(104857584); kvend = 23407700(93630800); length = 2806697/6553600
+2026-12-07 22:27:36,918 INFO MapTask: Finished spill 0
+2026-12-07 22:27:36,923 INFO Task: Task:attempt_local901362762_0001_m_000006_0 is done. And is in the process of committing
+2026-12-07 22:27:36,932 INFO LocalJobRunner: map
+2026-12-07 22:27:36,933 INFO Task: Task 'attempt_local901362762_0001_m_000006_0' done.
+2026-12-07 22:27:36,934 INFO Task: Final Counters for attempt_local901362762_0001_m_000006_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=15075
+		FILE: Number of bytes written=721001
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=234909696
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=17
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701686
+		Map output records=701675
+		Map output bytes=16697638
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701675
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=27
+		Total committed heap usage (bytes)=760217600
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33558528
+2026-12-07 22:27:36,935 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000006_0
+2026-12-07 22:27:36,935 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_m_000007_0
+2026-12-07 22:27:36,940 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:36,940 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:36,940 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:36,941 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:36,948 INFO MapTask: Processing split: hdfs://namenode:8020/shop/input/events.csv:234881024+33554397
+2026-12-07 22:27:36,954 INFO MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-07 22:27:36,954 INFO MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-07 22:27:36,954 INFO MapTask: soft limit at 83886080
+2026-12-07 22:27:36,954 INFO MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-07 22:27:36,954 INFO MapTask: kvstart = 26214396; length = 6553600
+2026-12-07 22:27:36,955 INFO MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-07 22:27:37,932 INFO LocalJobRunner: 
+2026-12-07 22:27:37,933 INFO MapTask: Starting flush of map output
+2026-12-07 22:27:37,933 INFO MapTask: Spilling map output
+2026-12-07 22:27:37,933 INFO MapTask: bufstart = 0; bufend = 16698953; bufvoid = 104857600
+2026-12-07 22:27:37,933 INFO MapTask: kvstart = 26214396(104857584); kvend = 23408160(93632640); length = 2806237/6553600
+2026-12-07 22:27:38,055 INFO MapTask: Finished spill 0
+2026-12-07 22:27:38,063 INFO Task: Task:attempt_local901362762_0001_m_000007_0 is done. And is in the process of committing
+2026-12-07 22:27:38,076 INFO LocalJobRunner: map
+2026-12-07 22:27:38,076 INFO Task: Task 'attempt_local901362762_0001_m_000007_0' done.
+2026-12-07 22:27:38,078 INFO Task: Final Counters for attempt_local901362762_0001_m_000007_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=15442
+		FILE: Number of bytes written=721168
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=268464093
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=19
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=701571
+		Map output records=701560
+		Map output bytes=16698953
+		Map output materialized bytes=135
+		Input split bytes=107
+		Combine input records=701560
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=67
+		Total committed heap usage (bytes)=795344896
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=11
+	File Input Format Counters 
+		Bytes Read=33554397
+2026-12-07 22:27:38,078 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_m_000007_0
+2026-12-07 22:27:38,078 INFO LocalJobRunner: map task executor complete.
+2026-12-07 22:27:38,091 INFO LocalJobRunner: Waiting for reduce tasks
+2026-12-07 22:27:38,092 INFO LocalJobRunner: Starting task: attempt_local901362762_0001_r_000000_0
+2026-12-07 22:27:38,107 INFO PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-07 22:27:38,108 INFO FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-07 22:27:38,108 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-07 22:27:38,109 INFO Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-07 22:27:38,111 INFO ReduceTask: Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@5dfd1852
+2026-12-07 22:27:38,113 WARN MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-07 22:27:38,136 INFO MergeManagerImpl: MergerManager: memoryLimit=556741440, maxSingleShuffleLimit=139185360, mergeThreshold=367449376, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-07 22:27:38,138 INFO EventFetcher: attempt_local901362762_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-07 22:27:38,168 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000002_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,171 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000002_0
+2026-12-07 22:27:38,172 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->131
+2026-12-07 22:27:38,175 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000005_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,176 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000005_0
+2026-12-07 22:27:38,176 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 2, commitMemory -> 131, usedMemory ->262
+2026-12-07 22:27:38,181 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000000_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,182 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000000_0
+2026-12-07 22:27:38,183 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 3, commitMemory -> 262, usedMemory ->393
+2026-12-07 22:27:38,184 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000003_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,184 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000003_0
+2026-12-07 22:27:38,185 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 4, commitMemory -> 393, usedMemory ->524
+2026-12-07 22:27:38,185 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000006_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,186 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000006_0
+2026-12-07 22:27:38,186 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 5, commitMemory -> 524, usedMemory ->655
+2026-12-07 22:27:38,188 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000004_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,189 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000004_0
+2026-12-07 22:27:38,189 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 6, commitMemory -> 655, usedMemory ->786
+2026-12-07 22:27:38,190 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000007_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,191 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000007_0
+2026-12-07 22:27:38,192 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 7, commitMemory -> 786, usedMemory ->917
+2026-12-07 22:27:38,193 INFO LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local901362762_0001_m_000001_0 decomp: 131 len: 135 to MEMORY
+2026-12-07 22:27:38,193 INFO InMemoryMapOutput: Read 131 bytes from map-output for attempt_local901362762_0001_m_000001_0
+2026-12-07 22:27:38,194 INFO MergeManagerImpl: closeInMemoryFile -> map-output of size: 131, inMemoryMapOutputs.size() -> 8, commitMemory -> 917, usedMemory ->1048
+2026-12-07 22:27:38,194 INFO EventFetcher: EventFetcher is interrupted.. Returning
+2026-12-07 22:27:38,195 INFO LocalJobRunner: 8 / 8 copied.
+2026-12-07 22:27:38,195 INFO MergeManagerImpl: finalMerge called with 8 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-07 22:27:38,202 INFO Merger: Merging 8 sorted segments
+2026-12-07 22:27:38,203 INFO Merger: Down to the last merge-pass, with 8 segments left of total size: 936 bytes
+2026-12-07 22:27:38,206 INFO MergeManagerImpl: Merged 8 segments, 1048 bytes to disk to satisfy reduce memory limit
+2026-12-07 22:27:38,209 INFO MergeManagerImpl: Merging 1 files, 1038 bytes from disk
+2026-12-07 22:27:38,219 INFO MergeManagerImpl: Merging 0 segments, 0 bytes from memory into reduce
+2026-12-07 22:27:38,219 INFO Merger: Merging 1 sorted segments
+2026-12-07 22:27:38,221 INFO Merger: Down to the last merge-pass, with 1 segments left of total size: 1020 bytes
+2026-12-07 22:27:38,222 INFO LocalJobRunner: 8 / 8 copied.
+2026-12-07 22:27:38,268 INFO deprecation: mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-07 22:27:38,368 INFO Task: Task:attempt_local901362762_0001_r_000000_0 is done. And is in the process of committing
+2026-12-07 22:27:38,373 INFO LocalJobRunner: 8 / 8 copied.
+2026-12-07 22:27:38,373 INFO Task: Task attempt_local901362762_0001_r_000000_0 is allowed to commit now
+2026-12-07 22:27:38,399 INFO FileOutputCommitter: Saved output of task 'attempt_local901362762_0001_r_000000_0' to hdfs://namenode:8020/shop/runs/01af89482661411fa58e3befbe9c4449/outage
+2026-12-07 22:27:38,401 INFO LocalJobRunner: reduce > reduce
+2026-12-07 22:27:38,401 INFO Task: Task 'attempt_local901362762_0001_r_000000_0' done.
+2026-12-07 22:27:38,402 INFO Task: Final Counters for attempt_local901362762_0001_r_000000_0: Counters: 30
+	File System Counters
+		FILE: Number of bytes read=17816
+		FILE: Number of bytes written=722206
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=268464093
+		HDFS: Number of bytes written=128
+		HDFS: Number of read operations=24
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=5
+		Reduce shuffle bytes=1080
+		Reduce input records=40
+		Reduce output records=5
+		Spilled Records=40
+		Shuffled Maps =8
+		Failed Shuffles=0
+		Merged Map outputs=8
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=795344896
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=128
+2026-12-07 22:27:38,403 INFO LocalJobRunner: Finishing task: attempt_local901362762_0001_r_000000_0
+2026-12-07 22:27:38,403 INFO LocalJobRunner: reduce task executor complete.
+2026-12-07 22:27:39,306 INFO Job:  map 100% reduce 100%
+2026-12-07 22:27:39,308 INFO Job: Job job_local901362762_0001 completed successfully
+2026-12-07 22:27:39,349 INFO Job: Counters: 37
+	File System Counters
+		FILE: Number of bytes read=125956
+		FILE: Number of bytes written=6486874
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1476566970
+		HDFS: Number of bytes written=128
+		HDFS: Number of read operations=120
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=11
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=5636277
+		Map output records=5636191
+		Map output bytes=134144466
+		Map output materialized bytes=1080
+		Input split bytes=856
+		Combine input records=5636191
+		Combine output records=40
+		Reduce input groups=5
+		Reduce shuffle bytes=1080
+		Reduce input records=40
+		Reduce output records=5
+		Spilled Records=80
+		Shuffled Maps =8
+		Failed Shuffles=0
+		Merged Map outputs=8
+		GC time elapsed (ms)=457
+		Total committed heap usage (bytes)=6214909952
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	itmo.highload.EventJob$DataQuality
+		BAD_ROWS=86
+	File Input Format Counters 
+		Bytes Read=268464093
+	File Output Format Counters 
+		Bytes Written=128

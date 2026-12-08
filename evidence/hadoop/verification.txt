@@ -1,0 +1,3 @@
+NameNode reports 2 live nodes after 20.6 s (includes stop and polling).
+Full HDFS read during outage: SHA-256 12f965f9f363d986cdb34c5ce458bb1ee5de2a0bf59780240547a7dd24668106
+All three jobs match generator totals and malformed row count.

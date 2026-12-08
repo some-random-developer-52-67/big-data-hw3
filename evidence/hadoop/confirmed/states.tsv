@@ -1,0 +1,6 @@
+stage	live_nodes	blocks	min_live_replicas	under_replicated	missing_blocks
+before	3	8	3	0	0
+outage	2	8	2	8	0
+outage-settled	2	8	2	8	0
+outage-end	2	8	2	8	0
+recovered	3	8	3	0	0

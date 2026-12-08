@@ -1,0 +1,13 @@
+sanchellik@Alexandrs-MacBook-Pro hadoop-run % docker compose ps -a --format '{{.Service}} {{.State}}' dn3
+dn3 exited
+sanchellik@Alexandrs-MacBook-Pro hadoop-run % grep -E 'Number of data-nodes|Under-replicated blocks|Missing blocks' outage-settled-fsck.txt
+ Number of data-nodes:	2
+ Under-replicated blocks:	8 (100.0 %)
+ Missing blocks:		0
+sanchellik@Alexandrs-MacBook-Pro hadoop-run % docker compose ps -a --format '{{.Service}} {{.State}}' dn3
+dn3 running
+sanchellik@Alexandrs-MacBook-Pro hadoop-run % grep -E 'Number of data-nodes|Under-replicated blocks|Missing blocks' recovered-fsck.txt
+ Number of data-nodes:	3
+ Under-replicated blocks:	0 (0.0 %)
+ Missing blocks:		0
+sanchellik@Alexandrs-MacBook-Pro hadoop-run %

@@ -1,0 +1,9 @@
+1796681782.939709 pid=44598 stop dn3 launched child=44705 blocked=True
+1796681782.945020 send first SIGTERM to 44598
+1796681783.566348 pid=44598 SIGTERM delivered
+1796681783.568898 pid=44598 start dn3 launched child=44708 blocked=False
+1796681783.571830 send second SIGTERM to 44598 during start dn3
+1796681783.572058 pid=44598 SIGTERM delivered
+1796681789.213456 exit=143; verification.txt=False
+1796681789.274059 dn3 container=running
+1796681794.001980 independent after: live=3; replicas=3,3,3,3,3,3,3,3

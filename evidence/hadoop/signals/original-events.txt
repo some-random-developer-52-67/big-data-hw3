@@ -1,0 +1,9 @@
+1796681702.668266 pid=44356 stop dn3 launched child=44489 blocked=True
+1796681702.672698 send first SIGTERM to 44356
+1796681703.289518 pid=44356 SIGTERM delivered
+1796681703.292252 pid=44356 start dn3 launched child=44493 blocked=False
+1796681703.294635 send second SIGTERM to 44356 during start dn3
+1796681703.294821 pid=44356 SIGTERM delivered
+1796681703.303253 exit=143; verification.txt=False
+1796681703.352168 dn3 container=exited
+1796681732.337679 independent after: live=2; replicas=2,2,2,2,2,2,2,2

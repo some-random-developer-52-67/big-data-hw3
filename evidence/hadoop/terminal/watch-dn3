@@ -1,0 +1,23 @@
+#!/bin/bash
+set -euo pipefail
+out=$1
+echo "Run ${out##*/}"
+for stage in outage-settled recovered; do
+    report="$out/$stage-fsck.txt"
+    want=2
+    [[ $stage == recovered ]] && want=3
+    for ((i=0;i<360;i++)); do
+        if [[ -s $report ]] && [[ $(grep -c "Live_repl=$want " "$report") = 8 ]]; then break; fi
+        sleep 1
+    done
+    [[ $(grep -c "Live_repl=$want " "$report") = 8 ]]
+    echo
+    echo "$stage · docker compose ps --all dn3"
+    docker compose ps --all --format '{{.Name}}  {{.State}}' dn3
+    echo "dfsadmin / fsck"
+    nodes=outage
+    [[ $stage == recovered ]] && nodes=recovered
+    grep '^Live datanodes' "$out/$nodes-nodes.txt"
+    grep -E '^ (Under-replicated blocks|Missing blocks):' "$report" | sed 's/^[[:space:]]*//'
+    awk '/Live_repl=/{split($4, a, "="); counts[a[2]]++} END {for (r in counts) print counts[r], "blocks with", r, "live replicas"}' "$report"
+done
