@@ -1,0 +1,25 @@
+Expression (Project names)
+  Limit (preliminary LIMIT (without OFFSET))
+    Sorting (Sorting for ORDER BY)
+      Expression ((Before ORDER BY + Projection))
+        Aggregating
+          Expression (Before GROUP BY)
+            Expression ((WHERE + Change column names to column identifiers))
+              ReadFromMergeTree (default.events)
+              Indexes:
+                MinMax
+                  Condition: true
+                  Parts: 12/12
+                  Granules: 1222/1222
+                Partition
+                  Condition: true
+                  Parts: 12/12
+                  Granules: 1222/1222
+                PrimaryKey
+                  Keys:
+                    event_type
+                  Condition: (event_type in [\'purchase\', \'purchase\'])
+                  Parts: 12/12
+                  Granules: 96/1222
+                  Search Algorithm: binary search
+                  Ranges: 12

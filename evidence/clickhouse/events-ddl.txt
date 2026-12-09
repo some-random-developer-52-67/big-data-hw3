@@ -1,0 +1,1 @@
+CREATE TABLE default.events\n(\n    `event_time` DateTime(\'UTC\'),\n    `event_type` LowCardinality(String),\n    `user_id` UInt64,\n    `country` LowCardinality(String),\n    `amount` Decimal(12, 2)\n)\nENGINE = MergeTree\nPARTITION BY toYYYYMM(event_time)\nORDER BY (event_type, event_time)\nSETTINGS index_granularity = 8192

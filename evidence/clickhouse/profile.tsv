@@ -1,0 +1,2 @@
+currentUser()	getSetting(\'readonly\')	getSetting(\'max_memory_usage\')	getSetting(\'max_execution_time\')
+analyst_ro	1	2000000000	30

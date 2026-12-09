@@ -1,0 +1,1 @@
+CREATE QUOTA analyst_hourly KEYED BY user_name FOR INTERVAL 1 hour MAX queries = 100 TO analyst_ro

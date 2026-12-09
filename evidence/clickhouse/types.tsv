@@ -1,0 +1,6 @@
+event_type	events	min(amount)	max(amount)	invalid_amounts
+add_to_cart	1200796	0.01	999.99	0
+click	2804382	0	0	0
+purchase	699558	0.01	999.99	0
+refund	99728	0.01	999.98	0
+view	5195536	0	0	0
