@@ -105,6 +105,23 @@ services:
       interval: 10s
       timeout: 5s
       retries: 12
+  redis:
+    image: redis:7.4.2-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "64mb", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+  limiter:
+    profiles: ["tools"]
+    build: ./redis
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: ["load"]
 
 volumes:
   nn:
@@ -115,3 +132,4 @@ volumes:
   job:
   maven-cache:
   clickhouse:
+  redis:
