@@ -1,0 +1,8 @@
+client  count  result    PTTL
+alice       1  ALLOW     5000 ms
+alice      10  ALLOW     4648 ms
+alice      11  DENY      4648 ms
+bob         1  ALLOW     5000 ms
+Checking expiry after the expected 5 s window ...
+alice  PTTL before next request: -2 ms
+alice       1  ALLOW     5000 ms

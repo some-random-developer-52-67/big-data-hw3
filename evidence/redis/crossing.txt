@@ -1,0 +1,46 @@
+clients=40  requests/client=200  operations=8000
+limit=10  window=5s  workers=40  one key per client
+client  allowed  denied  errors  windows  check
+     0       20     180       0        2  ok
+     1       20     180       0        2  ok
+     2       20     180       0        2  ok
+     3       20     180       0        2  ok
+     4       20     180       0        2  ok
+     5       20     180       0        2  ok
+     6       20     180       0        2  ok
+     7       20     180       0        2  ok
+     8       20     180       0        2  ok
+     9       20     180       0        2  ok
+    10       20     180       0        2  ok
+    11       20     180       0        2  ok
+    12       20     180       0        2  ok
+    13       20     180       0        2  ok
+    14       20     180       0        2  ok
+    15       20     180       0        2  ok
+    16       20     180       0        2  ok
+    17       20     180       0        2  ok
+    18       20     180       0        2  ok
+    19       20     180       0        2  ok
+    20       20     180       0        2  ok
+    21       20     180       0        2  ok
+    22       20     180       0        2  ok
+    23       20     180       0        2  ok
+    24       20     180       0        2  ok
+    25       20     180       0        2  ok
+    26       20     180       0        2  ok
+    27       20     180       0        2  ok
+    28       20     180       0        2  ok
+    29       20     180       0        2  ok
+    30       20     180       0        2  ok
+    31       20     180       0        2  ok
+    32       20     180       0        2  ok
+    33       20     180       0        2  ok
+    34       20     180       0        2  ok
+    35       20     180       0        2  ok
+    36       20     180       0        2  ok
+    37       20     180       0        2  ok
+    38       20     180       0        2  ok
+    39       20     180       0        2  ok
+allowed=800  denied=7200  redis_errors=0
+elapsed=5.7878s  operations/s=1382.2
+exit=0

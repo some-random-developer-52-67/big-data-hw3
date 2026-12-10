@@ -1,0 +1,46 @@
+clients=40  requests/client=200  operations=8000
+limit=10  window=5s  workers=40  one key per client
+client  allowed  denied  errors  windows  check
+     0        0     200       0        1  FAIL
+     1        0     200       0        1  FAIL
+     2        0     200       0        1  FAIL
+     3        0     200       0        1  FAIL
+     4        0     200       0        1  FAIL
+     5        0     200       0        1  FAIL
+     6        0     200       0        1  FAIL
+     7        0     200       0        1  FAIL
+     8        0     200       0        1  FAIL
+     9        0     200       0        1  FAIL
+    10        0     200       0        1  FAIL
+    11        0     200       0        1  FAIL
+    12        0     200       0        1  FAIL
+    13        0     200       0        1  FAIL
+    14        0     200       0        1  FAIL
+    15        0     200       0        1  FAIL
+    16        0     200       0        1  FAIL
+    17        0     200       0        1  FAIL
+    18        0     200       0        1  FAIL
+    19        0     200       0        1  FAIL
+    20        0     200       0        1  FAIL
+    21        0     200       0        1  FAIL
+    22        0     200       0        1  FAIL
+    23        0     200       0        1  FAIL
+    24        0     200       0        1  FAIL
+    25        0     200       0        1  FAIL
+    26        0     200       0        1  FAIL
+    27        0     200       0        1  FAIL
+    28        0     200       0        1  FAIL
+    29        0     200       0        1  FAIL
+    30        0     200       0        1  FAIL
+    31        0     200       0        1  FAIL
+    32        0     200       0        1  FAIL
+    33        0     200       0        1  FAIL
+    34        0     200       0        1  FAIL
+    35        0     200       0        1  FAIL
+    36        0     200       0        1  FAIL
+    37        0     200       0        1  FAIL
+    38        0     200       0        1  FAIL
+    39        0     200       0        1  FAIL
+allowed=0  denied=8000  redis_errors=0
+elapsed=0.7806s  operations/s=10249.1
+exit=1

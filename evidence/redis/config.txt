@@ -1,0 +1,6 @@
+maxmemory-policy
+noeviction
+maxmemory
+67108864
+appendonly
+yes
