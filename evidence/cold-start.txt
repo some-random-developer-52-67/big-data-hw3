@@ -1,0 +1,30 @@
+project=hw3-check-lpqbc existing_project_volumes=0
+clickhouse Up 48 seconds (healthy) 127.0.0.1:61011->8123/tcp, 127.0.0.1:61012->9000/tcp
+dn1 Up 48 seconds
+dn2 Up 47 seconds
+dn3 Up 48 seconds
+hdfs-init Exited (0) Less than a second ago
+job-build Exited (0) 18 seconds ago
+namenode Up 48 seconds
+redis Up 48 seconds (healthy) 6379/tcp
+runner Up 48 seconds
+/shop/input/events.csv 268435421 bytes, replicated: replication=3, 8 block(s):  OK
+Status: HEALTHY
+ Under-replicated blocks:	0 (0.0 %)
+ Missing blocks:		0
+bytes	268435421
+bad_rows	86
+view	1127699	0.00
+click	1126377	0.00
+add_to_cart	1127772	564144644.57
+purchase	1127494	563825821.50
+refund	1126849	563392987.69
+12f965f9f363d986cdb34c5ce458bb1ee5de2a0bf59780240547a7dd24668106  /dataset/events.csv
+currentUser()	count()	months	min(user_id)	max(user_id)
+analyst_ro	10000000	3	1	100000
+appendonly
+yes
+maxmemory
+67108864
+maxmemory-policy
+noeviction

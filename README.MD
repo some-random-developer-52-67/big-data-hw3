@@ -1,5 +1,25 @@
 # HW3. Большие данные и NoSQL
 
+## Запуск
+
+Из корня проекта, с Docker Compose, Bash и Python 3. Для ClickHouse нужны свободные порты 8123 и 9000.
+
+```sh
+docker compose up -d
+docker compose wait hdfs-init
+docker compose ps -a
+```
+
+Когда `job-build` и `hdfs-init` завершились с кодом 0, три DataNode запущены, а ClickHouse и Redis показывают `healthy`, можно повторить опыты:
+
+```sh
+python3 scripts/hadoop.py
+bash scripts/clickhouse.sh
+bash scripts/redis.sh
+```
+
+Вывод появится в `results/`. Протоколы для чисел и снимков ниже лежат в `evidence/`.
+
 ## 1. Hadoop
 
 CSV занимает 268435421 байт. При размере блока 32 МиБ он разбился на **8 блоков**. Репликация равна 3: в выводе `hdfs fsck /shop/input/events.csv -files -blocks -locations` напротив каждого блока видны адреса всех трёх DataNode.
@@ -59,3 +79,5 @@ CSV занимает 268435421 байт. При размере блока 32 М�
 Итого **400 допусков и 7600 отказов**, ошибок Redis – 0. С учётом сетевых вызовов получилось 12521.4 операции/с. Отдельно проверена граница окна: одиннадцатый запрос alice получил отказ, а после истечения ключа следующий запрос прошёл со счётчиком 1.
 
 ![Итог нагрузки и скорость обработки](docs/screenshots/rate-limit-load-summary.png)
+
+После `docker compose stop` и повторного запуска на тех же томах совпали SHA-256 файла HDFS и отпечатки строк ClickHouse за все три месяца. В Redis сохранилось значение контрольного ключа. Эту проверку повторяет `bash scripts/restart.sh`.
